@@ -1,0 +1,307 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="AI Visibility Snapshot for Hotels. Evidence-backed micro-results, delivered in stages without empty promises." />
+  <title>Hotel AI Visibility Snapshot — Evidence-Backed, Stage by Stage</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Sora:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="assets/css/site.css?v=1" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container header-row">
+      <a class="brand" href="#top" aria-label="AI Visibility Snapshot">
+        <span class="brand__mark" aria-hidden="true">▲</span>
+        <span class="brand__name">Hotel AI Visibility</span>
+      </a>
+
+      <nav class="nav" aria-label="Primary">
+        <a href="#preview">Live Preview</a>
+        <a href="#free">Free Snapshot</a>
+        <a href="#upgrade">Upgrade Path</a>
+        <a href="#faq">FAQ</a>
+        <a class="btn btn--primary" href="#start">Start Free Snapshot</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="top">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">AI VISIBILITY SNAPSHOT FOR HOTELS</p>
+          <h1>Micro-results your team can share with leadership, step by step.</h1>
+          <p class="lead">
+            We surface evidence-backed gaps in AI visibility, trust, and demand signals without promising outcomes.
+            Each stage delivers a short, boss-ready brief your team can forward immediately.
+          </p>
+
+          <div class="hero-actions">
+            <a class="btn btn--primary" href="#start">Run a Free Snapshot</a>
+            <a class="btn btn--ghost" href="#preview">See a Live Example</a>
+          </div>
+
+          <div class="hero-pills">
+            <span class="pill">Entity Verified</span>
+            <span class="pill">Policy Coverage Lite</span>
+            <span class="pill">Offer vs Visibility</span>
+            <span class="pill">Trust Gap Top-3</span>
+          </div>
+
+          <p class="hero-footnote">
+            No performance promises. Every insight includes evidence and a confidence rating.
+          </p>
+        </div>
+
+        <div class="hero-panel">
+          <div class="panel-header">
+            <span class="badge">Preview</span>
+            <span class="muted">Snapshot Card</span>
+          </div>
+          <div class="panel-body">
+            <div class="score" aria-label="AI Visibility Score">
+              <div class="score__value">6.2</div>
+              <div>
+                <div class="score__label">AI Visibility Score</div>
+                <div class="score__sub">Official site evidence only</div>
+              </div>
+            </div>
+            <div class="panel-block">
+              <div class="panel-title">Verified Entity</div>
+              <ul class="panel-list">
+                <li>Name & address match (official site)</li>
+                <li>Phone present on contact page</li>
+                <li>Confidence: High</li>
+              </ul>
+            </div>
+            <div class="panel-block">
+              <div class="panel-title">Boss-ready line</div>
+              <p class="panel-quote">
+                “We are verified as one entity, but policy coverage is thin — AI will lean on OTAs.”
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="preview">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <h2>Live Output Preview</h2>
+            <p class="muted">A rotating feed of micro-results. Each card is a standalone brief you can send upstairs.</p>
+          </div>
+          <div class="tier-toggle" role="tablist" aria-label="Output tiers">
+            <button class="tier-btn is-active" type="button" data-tier="free" role="tab" aria-selected="true">Free Snapshot</button>
+            <button class="tier-btn" type="button" data-tier="lite" role="tab" aria-selected="false">Paid Diagnostic Lite</button>
+            <button class="tier-btn" type="button" data-tier="full" role="tab" aria-selected="false">Full Audit</button>
+          </div>
+        </div>
+
+        <div class="preview-grid">
+          <div class="preview-steps" aria-label="Output steps">
+            <div class="preview-progress">
+              <div class="preview-progress__bar" id="progressBar"></div>
+            </div>
+            <div class="step-list" id="stepList"></div>
+          </div>
+
+          <div class="preview-card" id="previewCard" aria-live="polite">
+            <div class="preview-card__head">
+              <span class="badge" id="cardBadge">FREE</span>
+              <span class="confidence" id="cardConfidence">Confidence: High</span>
+            </div>
+            <h3 id="cardTitle">Entity Verified</h3>
+            <p class="preview-card__summary" id="cardSummary"></p>
+            <div class="preview-card__evidence">
+              <div class="preview-card__label">Evidence</div>
+              <ul class="evidence-list" id="cardEvidence"></ul>
+            </div>
+            <div class="preview-card__boss">
+              <div class="preview-card__label">Boss-ready line</div>
+              <p id="cardBoss"></p>
+              <button class="btn btn--ghost btn--small" id="copyBoss">Copy line</button>
+            </div>
+            <div class="preview-card__meta" id="cardMeta"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--alt" id="free">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <h2>What the Free Snapshot Includes</h2>
+            <p class="muted">Enough to prove value and spark internal buy-in without overpromising outcomes.</p>
+          </div>
+          <a class="btn btn--primary" href="#start">Run the Free Snapshot</a>
+        </div>
+
+        <div class="grid cards">
+          <div class="card">
+            <div class="card__title">Entity Verified</div>
+            <p class="card__text">We confirm the official entity using name, address, and phone from the hotel’s site.</p>
+          </div>
+          <div class="card">
+            <div class="card__title">Policy Coverage Lite</div>
+            <p class="card__text">We flag missing or unclear policies that force AI to cite OTAs instead of you.</p>
+          </div>
+          <div class="card">
+            <div class="card__title">Offer vs Visibility Snapshot</div>
+            <p class="card__text">We map 12 demand clusters using only official-site evidence, with confidence notes.</p>
+          </div>
+          <div class="card">
+            <div class="card__title">One-Move Recommendation</div>
+            <p class="card__text">A single fix with a clear “Definition of Done.” No promises, just a concrete next step.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="upgrade">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <h2>Upgrade Path (When You’re Ready)</h2>
+            <p class="muted">Each upgrade unlocks deeper evidence and a more actionable plan.</p>
+          </div>
+        </div>
+
+        <div class="grid upgrade-grid">
+          <div class="upgrade-card">
+            <div class="upgrade-card__top">
+              <span class="badge">Free</span>
+              <h3>Snapshot</h3>
+            </div>
+            <ul class="upgrade-list">
+              <li>Verified entity signals</li>
+              <li>Policy coverage gaps</li>
+              <li>Offer vs visibility snapshot</li>
+              <li>Boss-ready micro-briefs</li>
+            </ul>
+          </div>
+          <div class="upgrade-card">
+            <div class="upgrade-card__top">
+              <span class="badge">Paid</span>
+              <h3>Diagnostic Lite</h3>
+            </div>
+            <ul class="upgrade-list">
+              <li>Top 3 trust gaps (OTA vs site)</li>
+              <li>Visibility vs competitors (if provided)</li>
+              <li>AI cost-to-trust narrative</li>
+              <li>Short 30/60/90 outline</li>
+            </ul>
+          </div>
+          <div class="upgrade-card">
+            <div class="upgrade-card__top">
+              <span class="badge">Full</span>
+              <h3>Implementation Plan</h3>
+            </div>
+            <ul class="upgrade-list">
+              <li>Contradiction backlog with owners</li>
+              <li>90-day growth plan by cluster</li>
+              <li>Review friction + ops fixes</li>
+              <li>ROI measurement framework</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--alt" id="start">
+      <div class="container start-grid">
+        <div>
+          <h2>Run a Free Snapshot</h2>
+          <p class="muted">We only use public sources. No logins required.</p>
+          <ul class="checklist">
+            <li>Confidence rating on every insight</li>
+            <li>No performance promises</li>
+            <li>Shareable micro-results after each stage</li>
+          </ul>
+        </div>
+        <form class="start-form" aria-label="Free snapshot form" data-webhook="">
+          <label>
+            Hotel name
+            <input type="text" name="hotel_name" placeholder="Bristol Belgrade" required />
+          </label>
+          <label>
+            Primary domain
+            <input type="url" name="primary_domain" placeholder="https://yourhotel.com" required />
+          </label>
+          <div class="form-row">
+            <label>
+              City
+              <input type="text" name="city" placeholder="Belgrade" required />
+            </label>
+            <label>
+              Country
+              <input type="text" name="country" placeholder="Serbia" required />
+            </label>
+          </div>
+          <label>
+            Google Maps / GBP link (optional)
+            <input type="url" name="gmaps_url" placeholder="https://maps.app.goo.gl/..." />
+          </label>
+          <label>
+            Work email
+            <input type="email" name="report_email" placeholder="name@hotel.com" required />
+          </label>
+          <button class="btn btn--primary" type="submit">Start Free Snapshot</button>
+          <p class="muted small">Submitting this form will enable the snapshot run once connected to the workflow.</p>
+        </form>
+      </div>
+    </section>
+
+    <section class="section" id="faq">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <h2>FAQ</h2>
+          </div>
+        </div>
+        <div class="faq">
+          <details>
+            <summary>Do you promise ranking improvements or AI traffic growth?</summary>
+            <p>No. We only promise evidence-backed diagnostics and a clear plan. Outcomes depend on implementation and market dynamics.</p>
+          </details>
+          <details>
+            <summary>How fast do we receive the first output?</summary>
+            <p>The snapshot is designed to deliver the first micro-results immediately as each stage finishes.</p>
+          </details>
+          <details>
+            <summary>What sources do you use?</summary>
+            <p>Free runs use official-site evidence only. Paid layers can include OTAs, Google profiles, and other verified sources.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-row">
+      <div>
+        <div class="brand brand--footer">
+          <span class="brand__mark" aria-hidden="true">▲</span>
+          <span class="brand__name">Hotel AI Visibility</span>
+        </div>
+        <div class="muted">Evidence-based GEO / AEO diagnostics for hotels.</div>
+      </div>
+      <div class="footer-links">
+        <a href="#start">Run Free Snapshot</a>
+        <a href="#preview">Live Preview</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/site.js"></script>
+</body>
+</html>
